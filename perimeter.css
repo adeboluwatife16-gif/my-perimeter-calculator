@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 2rem;
+    max-width: 400px;
+    margin: auto;
+    background-color: blueviolet;
+}
+
+label{
+    color: black;
+    font-style: italic;
+}
+input,
+button {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+input {
+    padding: 0.4rem;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 1rem;
+    font-weight: bold;
+}

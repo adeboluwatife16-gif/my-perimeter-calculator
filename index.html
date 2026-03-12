@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Perimeter Calculator</title>
+    <link rel="stylesheet" href="perimeter.css">
+</head>
+<body>
+    <h1>Perimeter Calculator</h1>
+
+    <label for="length">Length:</label>
+    <input type="number" id="length">
+
+    <label for="width">Width:</label>
+    <input type="number" id="width">
+
+    
+    <button onclick="calculate()">Calculate Perimeter</button>
+
+    <div id="result"></div>
+
+    <script>
+        function calculate() {
+
+            let lenght = +document.getElementById('length').value;
+            let width = +document.getElementById('width').value;
+
+            let perimeter = 2 * (lenght + width);
+            document.getElementById('result').textContent =
+                'Perimeter: ' + perimeter;
+        }
+    </script>
+</body>
+</html>
